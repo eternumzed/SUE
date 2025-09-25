@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+
+Name: content.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: ZTuA5u+/p48TiSAFkqrQi2BiNzs=
+SHA256-Digest: tRWGYBUiRSzLcQxqiYFr6Ec2AJypKG8YqWNIVSVeu0o=
+
+Name: manifest.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 3lMeQTqu6o6xxBZO4h93RQhi6KM=
+SHA256-Digest: bPQVrUloOiiuD2+GVdbQ+cSpIKKApVik74/9FFZ90cs=
+
+Name: content.css
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: nFq1oM5n0lJioBLZSw15DF0DTOg=
+SHA256-Digest: XKejFETIn4jnVeNLhJWbVKQ5ytGYw8Z0cnGjy+D1p7g=
+
