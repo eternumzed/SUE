@@ -1,16 +1,26 @@
-/* Modal */
+.C8325s,
+.D4f2ae,
+.D7m4fk,
 .rq25k,
 #promo,
 #showroom,
 .Cto1rx,
-.D5an6 {
+.D5an6,
+.Cip2pk,
+#youtube-container,
+#player,
+.B3a4ku {
     display: none !important;
 }
 
-/* Blur */
-.Cip2pk {
+.uxw1uw,
+.vgc1tt {
     -webkit-backdrop-filter: 0px !important;
     backdrop-filter: 0px !important;
+}
+
+.uxw1uw {
+    z-index: -1 !important;
 }
 
 .I19w {
@@ -19,15 +29,4 @@
 
 .D5a2v7 {
     visibility: hidden !important;
-}
-
-.uxw1uw,
-.B3a4ku,
-.vgc1tt {
-    -webkit-backdrop-filter: 0px !important;
-    backdrop-filter: 0px !important;
-}
-
-.uxw1uw {
-    z-index: -1;
 }
